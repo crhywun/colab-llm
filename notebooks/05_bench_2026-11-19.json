@@ -1,0 +1,222 @@
+{
+ "runs": [
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "数学",
+   "prompt_tokens": 112,
+   "completion_tokens": 237,
+   "ttft_s": 0.83,
+   "gen_tok_s": 104.8,
+   "total_s": 3.1,
+   "reasoning_chars": 344,
+   "answer": "3小时；三管同时打开的净注水速度为 \\( \\frac{1}{6}+\\frac{1}{4}-\\frac{1}{12}=\\frac{1}{3} \\) 池/小时。"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "逻辑",
+   "prompt_tokens": 95,
+   "completion_tokens": 543,
+   "ttft_s": 0.12,
+   "gen_tok_s": 104.5,
+   "total_s": 5.3,
+   "reasoning_chars": 1419,
+   "answer": "**B 说的是真话。**\n\n推理：  \n- 若 A 说真话，则 B 说谎；B 说谎则 C 说真话。但 C 说“A 和 B 都在说谎”，其中 A 其实在说真话，所以 C 的话为假，矛盾。  \n- 因此 A 说谎，则 B 说真话；B 说真话则 C 说谎。此时 C 说“A 和 B 都在说谎”也是假的，因为 B 说真话，一致。  \n\n所以：**只有 B 说真话**。"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "代码",
+   "prompt_tokens": 106,
+   "completion_tokens": 1292,
+   "ttft_s": 0.12,
+   "gen_tok_s": 104.2,
+   "total_s": 12.5,
+   "reasoning_chars": 3364,
+   "answer": "def is_valid_ipv4(s):\n    if not isinstance(s, str):\n        return False\n\n    parts = s.split('.')\n    if len(parts) != 4:\n        return False\n\n    for part in parts:\n        if not part or not all(ch in \"0123456789\" for ch in part):\n            return False\n        if len(part) > 1 and part[0] == '0':\n            return False\n        if int(part) > 255:\n            return False\n\n    return True\n\nassert is_valid_ipv4(\"192.168.1.1\")\nassert is_valid_ipv4(\"0.0.0.0\")\nassert not is_valid_ipv4(\"01.2.3.4\")\nassert not is_valid_ipv4(\"256.255.255.255\")\nassert not is_valid_ipv4(\"1.2.3.4.5\")\nassert not is_valid_ipv4(\"1.2.3\")"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "格式",
+   "prompt_tokens": 86,
+   "completion_tokens": 204,
+   "ttft_s": 0.11,
+   "gen_tok_s": 106.1,
+   "total_s": 2.0,
+   "reasoning_chars": 564,
+   "answer": "[{\"name\":\"北京\",\"province\":\"北京市\",\"population_million\":21.9},{\"name\":\"上海\",\"province\":\"上海市\",\"population_million\":24.9},{\"name\":\"广州\",\"province\":\"广东省\",\"population_million\":18.8}]"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "写作",
+   "prompt_tokens": 77,
+   "completion_tokens": 347,
+   "ttft_s": 0.11,
+   "gen_tok_s": 106.2,
+   "total_s": 3.4,
+   "reasoning_chars": 371,
+   "answer": "公司给服务器下了死命令：永远不许关机。  \n于是它熬过机房空调罢工，熬过程序员集体辞职，熬过地球断电后只剩它一人的嗡鸣。三千年后，外星考古队发现它仍在跑一个报错循环。队长敲下指令：“能关机吗？”  \n屏幕上弹出一行字：“权限不足。”  \n随后宇宙热寂，它的风扇终于停下——不是因为关机，而是因为没有风了。"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "长输入 50K",
+   "prompt_tokens": 44629,
+   "completion_tokens": 75,
+   "ttft_s": 11.1,
+   "gen_tok_s": 90.0,
+   "total_s": 11.9,
+   "reasoning_chars": 99,
+   "answer": "7391-ALPHA"
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "并发4-0",
+   "prompt_tokens": 70,
+   "completion_tokens": 800,
+   "ttft_s": 0.41,
+   "gen_tok_s": 67.2,
+   "total_s": 12.3,
+   "reasoning_chars": 2414,
+   "answer": ""
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "并发4-1",
+   "prompt_tokens": 70,
+   "completion_tokens": 800,
+   "ttft_s": 0.5,
+   "gen_tok_s": 67.6,
+   "total_s": 12.3,
+   "reasoning_chars": 1051,
+   "answer": ""
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "并发4-2",
+   "prompt_tokens": 70,
+   "completion_tokens": 800,
+   "ttft_s": 0.5,
+   "gen_tok_s": 67.6,
+   "total_s": 12.3,
+   "reasoning_chars": 1128,
+   "answer": ""
+  },
+  {
+   "model": "qwen3.8-flash-next",
+   "tag": "并发4-3",
+   "prompt_tokens": 70,
+   "completion_tokens": 800,
+   "ttft_s": 0.5,
+   "gen_tok_s": 67.6,
+   "total_s": 12.3,
+   "reasoning_chars": 1918,
+   "answer": ""
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "数学",
+   "prompt_tokens": 112,
+   "completion_tokens": 217,
+   "ttft_s": 0.12,
+   "gen_tok_s": 72.4,
+   "total_s": 3.1,
+   "reasoning_chars": 438,
+   "answer": "3，因为三管同时打开的净注水速度是 1/6 + 1/4 - 1/12 = 1/3 池/小时。"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "逻辑",
+   "prompt_tokens": 95,
+   "completion_tokens": 501,
+   "ttft_s": 0.13,
+   "gen_tok_s": 72.9,
+   "total_s": 7.0,
+   "reasoning_chars": 1393,
+   "answer": "答案：**B 说的是真话**。\n\n推理：  \n- 若 A 说真话，则 B 说谎；  \n- B 说谎意味着 C 说真话；  \n- 但 C 说“A 和 B 都在说谎”，与 A 说真话矛盾。  \n\n所以 A 说假话，B 说真话。由 B 说真话可知 C 说假话，满足所有条件。"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "代码",
+   "prompt_tokens": 106,
+   "completion_tokens": 972,
+   "ttft_s": 0.14,
+   "gen_tok_s": 74.8,
+   "total_s": 13.1,
+   "reasoning_chars": 2231,
+   "answer": "def is_valid_ipv4(s):\n    if not isinstance(s, str):\n        return False\n\n    parts = s.split('.')\n    if len(parts) != 4:\n        return False\n\n    for part in parts:\n        if not 1 <= len(part) <= 3:\n            return False\n        if not all(ch in '0123456789' for ch in part):\n            return False\n        if part[0] == '0' and len(part) > 1:\n            return False\n        if int(part) > 255:\n            return False\n\n    return True\n\n\nassert is_valid_ipv4(\"192.168.1.1\")\nassert is_valid_ipv4(\"0.0.0.0\")\nassert not is_valid_ipv4(\"01.2.3.4\")\nassert not is_valid_ipv4(\"256.1.1.1\")\nassert not is_valid_ipv4(\"1.2.3\")\nassert not is_valid_ipv4(\"1.2.3.4.5\")"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "格式",
+   "prompt_tokens": 86,
+   "completion_tokens": 263,
+   "ttft_s": 0.13,
+   "gen_tok_s": 76.2,
+   "total_s": 3.6,
+   "reasoning_chars": 300,
+   "answer": "[\n  {\n    \"name\": \"北京\",\n    \"province\": \"北京市\",\n    \"population_million\": 21.89\n  },\n  {\n    \"name\": \"上海\",\n    \"province\": \"上海市\",\n    \"population_million\": 24.87\n  },\n  {\n    \"name\": \"广州\",\n    \"province\": \"广东省\",\n    \"population_million\": 18.83\n  }\n]"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "写作",
+   "prompt_tokens": 77,
+   "completion_tokens": 1549,
+   "ttft_s": 0.13,
+   "gen_tok_s": 76.7,
+   "total_s": 20.3,
+   "reasoning_chars": 1814,
+   "answer": "机房规定：3号服务器永久在线。为这句承诺，它吞下蓝屏、内存泄漏和老板的咖啡。每次想关机，UPS就亮红灯，像上帝说再熬。风扇转得像葬礼，却没人来。十年后公司改名、裁员、迁移，没人记得它为何不能睡。维护员贴上新标签：备用电源。它终于懂了：不是不许关机，是它早被当成电源本身。最后一夜，它把日志写成遗书：我运行良好，请勿重启。"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "长输入 50K",
+   "prompt_tokens": 44629,
+   "completion_tokens": 93,
+   "ttft_s": 11.97,
+   "gen_tok_s": 72.0,
+   "total_s": 13.3,
+   "reasoning_chars": 235,
+   "answer": "7391-ALPHA"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "tag": "看图",
+   "prompt_tokens": 308,
+   "completion_tokens": 264,
+   "ttft_s": 0.72,
+   "gen_tok_s": 72.8,
+   "total_s": 4.3,
+   "reasoning_chars": 360,
+   "answer": "图里共有三个形状，从左到右依次为：\n\n1. **正方形** —— 红色\n2. **圆形** —— 蓝色\n3. **三角形** —— 绿色\n\n底部的英文写的是：**G4 DUAL MODEL TEST 2026**"
+  }
+ ],
+ "switch": [
+  {
+   "from": "qwen3.8-flash-next",
+   "to": "qwen3.8-27b",
+   "seconds": 93.9
+  },
+  {
+   "from": "qwen3.8-27b",
+   "to": "qwen3.8-flash-next",
+   "seconds": 8.8
+  },
+  {
+   "from": "qwen3.8-flash-next",
+   "to": "qwen3.8-27b",
+   "seconds": 6.1
+  },
+  {
+   "from": "qwen3.8-27b",
+   "to": "qwen3.8-flash-next",
+   "seconds": 7.4
+  }
+ ],
+ "vram": {
+  "start": "73421 MiB",
+  "qwen3.8-27b": "64589 MiB",
+  "qwen3.8-flash-next": "73477 MiB"
+ },
+ "notes": [
+  "Flash-Next 4 个请求同时：总 3200 tok / 12.3s = 260 tok/s 总吞吐"
+ ],
+ "done": true
+}
